@@ -13,6 +13,7 @@ Writes:
     products.js                     the product data, for the browser
     <category>/index.html           one per category
     <category>/<slug>/index.html    one per product
+    privacy/ returns/ shipping/ care/   the policy pages, from _policies/
     sitemap.xml
 
 Nothing runs at request time. GitHub Pages serves the output as plain files.
@@ -49,6 +50,50 @@ CATEGORY_BLURB = {
     "bracelets": "Handmade gemstone bracelets on 18K gold-plated stainless steel, made one piece at a time in South Africa.",
     "rings":     "Handmade gemstone rings on 18K gold-plated stainless steel, made one piece at a time in South Africa.",
 }
+
+# The policy pages. The text of each lives in _policies/<slug>.html as a plain
+# HTML fragment (headings, paragraphs, lists): edit it there, then run this
+# script. The underscore keeps GitHub Pages from serving the bare fragments.
+# slug: (page heading, meta description)
+POLICY_PAGES = {
+    "privacy":  ("Privacy Notice",
+                 "What personal information fire&amp;faye collects, why, who else handles it, how long it is kept and what you can ask us to do with it."),
+    "returns":  ("Returns and Refunds",
+                 "How to return or exchange a fire&amp;faye piece, what to do if it is faulty, and how refunds are paid."),
+    "shipping": ("Shipping",
+                 "Where fire&amp;faye delivers, what shipping costs, how long it takes and what happens if a parcel goes wrong."),
+    "care":     ("Jewellery Care",
+                 "How to look after your fire&amp;faye jewellery: gold-plated stainless steel, gemstones, cleaning and storage."),
+}
+
+# Who the seller is (ECT Act s43). One copy, dropped into every policy page
+# that has a <!--SELLER--> marker.
+SELLER_HTML = """    <dl class="policy-seller">
+      <dt>Seller</dt><dd>Paige Grant (sole proprietor), trading as fire&amp;faye</dd>
+      <dt>Address</dt><dd>98 Wagtail Crescent, Wierdaglen Estate, Centurion, 0157</dd>
+      <dt>Phone</dt><dd><a href="tel:+27718745510">071 874 5510</a></dd>
+      <dt>Email</dt><dd><a href="mailto:orders@fireandfaye.co.za">orders@fireandfaye.co.za</a></dd>
+      <dt>Website</dt><dd>fireandfaye.co.za</dd>
+      <dt>Payment</dt><dd>Card, through Yoco. Prices are in South African rand. fire&amp;faye is not registered for VAT.</dd>
+    </dl>
+"""
+
+# Returns and shipping terms for the product markup. They restate the Returns
+# and Shipping pages: change those and these together.
+RETURN_DAYS = 7
+HANDLING_DAYS = (2, 3)
+TRANSIT_DAYS = (2, 5)
+
+
+def shipping_fees():
+    """(fee, free-from) in cents, read from app.js so the product markup can
+    never disagree with what the cart charges."""
+    src = open("app.js", encoding="utf-8").read()
+    fee = re.search(r"const SHIPPING_CENTS = (\d+);", src)
+    free = re.search(r"const FREE_SHIPPING_MIN_CENTS = (\d+);", src)
+    if not (fee and free):
+        raise SystemExit("build.py: shipping fee constants not found in app.js")
+    return int(fee.group(1)), int(free.group(1))
 
 
 # ── reading the shared chrome out of index.html ──────────────────────────────
@@ -186,6 +231,7 @@ def card(p):
 
 def product_page(p, nav, footer):
     label = CATEGORY_LABELS[p["category"]]
+    ship_fee, ship_free_min = shipping_fees()
     url = f"{SITE}/{p['category']}/{p['id']}/"
     desc_short = re.sub(r"\s+", " ", p["desc"]).strip()
     meta_desc = html.escape(desc_short[:155].rsplit(" ", 1)[0] + "…")
@@ -208,7 +254,28 @@ def product_page(p, nav, footer):
             "itemCondition": "https://schema.org/NewCondition",
             "shippingDetails": {
                 "@type": "OfferShippingDetails",
+                "shippingRate": {
+                    "@type": "MonetaryAmount",
+                    "value": f"{(0 if cents >= ship_free_min else ship_fee) / 100:.2f}",
+                    "currency": "ZAR",
+                },
                 "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ZA"},
+                "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {"@type": "QuantitativeValue", "minValue": HANDLING_DAYS[0],
+                                     "maxValue": HANDLING_DAYS[1], "unitCode": "DAY"},
+                    "transitTime": {"@type": "QuantitativeValue", "minValue": TRANSIT_DAYS[0],
+                                    "maxValue": TRANSIT_DAYS[1], "unitCode": "DAY"},
+                },
+            },
+            "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "ZA",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": RETURN_DAYS,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility",
+                "merchantReturnLink": SITE + "/returns/",
             },
         },
     }
@@ -253,6 +320,7 @@ def product_page(p, nav, footer):
         <p class="pdp-desc">{html.escape(p["desc"])}</p>
         <button class="btn-primary pdp-add" id="pdp-add" type="button" data-id="{p['id']}">Add to Cart</button>
         <p class="pdp-note">Free shipping on orders over <span data-fee="free-min">R499</span> · Courier, 2&ndash;5 working days</p>
+        <p class="pdp-note pdp-links"><a href="/returns/">Returns</a> · <a href="/shipping/">Shipping</a> · <a href="/care/">Jewellery care</a></p>
       </div>
     </div>
   </main>
@@ -395,6 +463,7 @@ def cart_page(nav, footer):
         <button class="cart-pay" id="cart-pay" type="button">Pay with Yoco</button>
         <p class="cart-error" id="cart-error" hidden></p>
         <p class="cart-secure-note">Card details are entered on Yoco&rsquo;s secure payment page, never on this site.</p>
+        <p class="cart-secure-note">Before you pay, see our <a href="/returns/">Returns</a>, <a href="/shipping/">Shipping</a> and <a href="/privacy/">Privacy</a> pages.</p>
       </aside>
     </div>
   </main>
@@ -433,6 +502,7 @@ def account_page(nav, footer):
       <div class="turnstile-box" id="ts-account" data-turnstile="account-sign-in"></div>
       <button class="btn-primary account-btn" id="acc-send" type="button">Email me a code</button>
       <p class="account-muted">Orders you placed as a guest will appear here too, as long as you use the same email address.</p>
+      <p class="account-muted">We use your email address to sign you in and show your orders. See our <a href="/privacy/">Privacy notice</a>.</p>
     </section>
 
     <section class="account-card" id="acc-step-code" hidden>
@@ -676,6 +746,29 @@ def admin_page(nav, footer):
     )
 
 
+def policy_page(slug, nav, footer):
+    """A text page: the fragment in _policies/<slug>.html inside the shared
+    chrome. app.js is loaded for the nav and the [data-fee] prices."""
+    title, desc = POLICY_PAGES[slug]
+    body = open(f"_policies/{slug}.html", encoding="utf-8").read()
+    body = body.replace("<!--SELLER-->\n", SELLER_HTML)
+    if "<!--SELLER-->" in body:
+        raise SystemExit(f"build.py: <!--SELLER--> must be on a line of its own in _policies/{slug}.html")
+    return (
+        head(f"{title} | {BRAND}", desc, f"{SITE}/{slug}/", SITE + "/og-image.jpg")
+        + nav + "\n\n"
+        + '  <main class="policy">\n'
+        + crumbs([("Home", "/"), (title, None)])
+        + f'\n    <h1 class="policy-title">{title}</h1>\n\n'
+        + body
+        + "  </main>\n\n"
+        + footer + "\n\n"
+        + '  <script src="/products.js"></script>\n'
+        + '  <script src="/app.js"></script>\n\n'
+        + "</body>\n</html>\n"
+    )
+
+
 def sitemap(products):
     today = date.today().isoformat()
     urls = [(SITE + "/", "1.0")]
@@ -685,6 +778,7 @@ def sitemap(products):
     cats = dict.fromkeys(p["category"] for p in products)
     urls += [(f"{SITE}/{c}/", "0.8") for c in cats]
     urls += [(f"{SITE}/{p['category']}/{p['id']}/", "0.7") for p in products]
+    urls += [(f"{SITE}/{slug}/", "0.3") for slug in POLICY_PAGES]
     body = "\n".join(
         f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{today}</lastmod>\n"
         f"    <priority>{pri}</priority>\n  </url>"
@@ -735,6 +829,11 @@ def main():
     os.makedirs("admin", exist_ok=True)
     open("admin/index.html", "w", encoding="utf-8").write(admin_page(nav, footer))
     written.append("admin/index.html")
+
+    for slug in POLICY_PAGES:
+        os.makedirs(slug, exist_ok=True)
+        open(f"{slug}/index.html", "w", encoding="utf-8").write(policy_page(slug, nav, footer))
+        written.append(f"{slug}/index.html")
 
     open("sitemap.xml", "w", encoding="utf-8").write(sitemap(products))
     written.append("sitemap.xml")
