@@ -80,7 +80,7 @@ SELLER_HTML = """    <dl class="policy-seller">
 
 # Returns and shipping terms for the product markup. They restate the Returns
 # and Shipping pages: change those and these together.
-RETURN_DAYS = 7
+RETURN_DAYS = 14
 HANDLING_DAYS = (2, 3)
 TRANSIT_DAYS = (2, 5)
 
