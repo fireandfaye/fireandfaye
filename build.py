@@ -70,7 +70,7 @@ POLICY_PAGES = {
 # that has a <!--SELLER--> marker.
 SELLER_HTML = """    <dl class="policy-seller">
       <dt>Seller</dt><dd>Paige Grant (sole proprietor), trading as fire&amp;faye</dd>
-      <dt>Address</dt><dd>98 Wagtail Crescent, Wierdaglen Estate, Centurion, 0157</dd>
+      <dt>Address</dt><dd>98 Wagtail Crescent, Wierdaglen Estate, Centurion, 0157. This is also our address for legal documents.</dd>
       <dt>Phone</dt><dd><a href="tel:+27718745510">071 874 5510</a></dd>
       <dt>Email</dt><dd><a href="mailto:orders@fireandfaye.co.za">orders@fireandfaye.co.za</a></dd>
       <dt>Website</dt><dd>fireandfaye.co.za</dd>
@@ -275,6 +275,7 @@ def product_page(p, nav, footer):
                 "merchantReturnDays": RETURN_DAYS,
                 "returnMethod": "https://schema.org/ReturnByMail",
                 "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility",
+                "itemDefectReturnFees": "https://schema.org/FreeReturn",
                 "merchantReturnLink": SITE + "/returns/",
             },
         },
@@ -319,7 +320,7 @@ def product_page(p, nav, footer):
         <p class="pdp-price">{p['price']}</p>
         <p class="pdp-desc">{html.escape(p["desc"])}</p>
         <button class="btn-primary pdp-add" id="pdp-add" type="button" data-id="{p['id']}">Add to Cart</button>
-        <p class="pdp-note">Free shipping on orders over <span data-fee="free-min">R499</span> · Courier, 2&ndash;5 working days</p>
+        <p class="pdp-note">Free shipping on orders from <span data-fee="free-min">R499</span> · Courier, 2&ndash;5 working days</p>
         <p class="pdp-note pdp-links"><a href="/returns/">Returns</a> · <a href="/shipping/">Shipping</a> · <a href="/care/">Jewellery care</a></p>
       </div>
     </div>
@@ -463,7 +464,7 @@ def cart_page(nav, footer):
         <button class="cart-pay" id="cart-pay" type="button">Pay with Yoco</button>
         <p class="cart-error" id="cart-error" hidden></p>
         <p class="cart-secure-note">Card details are entered on Yoco&rsquo;s secure payment page, never on this site.</p>
-        <p class="cart-secure-note">Before you pay, see our <a href="/returns/">Returns</a>, <a href="/shipping/">Shipping</a> and <a href="/privacy/">Privacy</a> pages.</p>
+        <p class="cart-secure-note">By paying you accept our <a href="/returns/">Returns</a> and <a href="/shipping/">Shipping</a> terms. We use your details only to fulfil your order: see <a href="/privacy/">Privacy</a>.</p>
       </aside>
     </div>
   </main>
