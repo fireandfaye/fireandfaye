@@ -16,7 +16,7 @@ const PRODUCTS = [
     "name": "Clover & Cloud Bracelet",
     "price": "R249.00",
     "category": "bracelets",
-    "desc": "Abundance • Opportunity • Inner Harmony • New Beginnings\n\nA delicate double-chain bracelet featuring soft green Aventurine and dreamy Opalite beads, finished with golden details. Green Aventurine is traditionally associated with luck and abundance, while Opalite is associated with emotional balance, clarity and new beginnings.\n\nDetails: Green Aventurine • Opalite • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Abundance • Opportunity • Inner Harmony • New Beginnings\n\nA delicate double-chain bracelet featuring soft green Aventurine and dreamy Opalite beads, finished with golden details. Green Aventurine is traditionally associated with luck and abundance, while Opalite is associated with emotional balance, clarity and new beginnings.\n\nDetails: Green Aventurine • Opalite • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/clover-and-cloud-bracelet-1.jpg",
       "/images/products/clover-and-cloud-bracelet-2.jpg",
@@ -50,7 +50,7 @@ const PRODUCTS = [
     "name": "Milky Way Bracelet",
     "price": "R239.00",
     "category": "bracelets",
-    "desc": "Clarity • Calm • Harmony • Spiritual Connection\n\nThis delicate double-chain bracelet features soft, milky white quartz beads interspersed with tiny golden accents. White Quartz is traditionally associated with clarity, balance and positive energy, making this an effortlessly elegant piece with a touch of celestial charm.\n\nDetails: White Quartz • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Clarity • Calm • Harmony • Spiritual Connection\n\nThis delicate double-chain bracelet features soft, milky white quartz beads interspersed with tiny golden accents. White Quartz is traditionally associated with clarity, balance and positive energy, making this an effortlessly elegant piece with a touch of celestial charm.\n\nDetails: White Quartz • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/milky-way-bracelet-1.jpg",
       "/images/products/milky-way-bracelet-2.jpg",
@@ -62,7 +62,7 @@ const PRODUCTS = [
     "name": "Rosewater Dreams Bracelet",
     "price": "R279.00",
     "category": "bracelets",
-    "desc": "A dreamy blend of blush pinks, lilac and soft purple tones, featuring Amethyst, Rose Quartz and Pink Chalcedony. Amethyst is traditionally associated with intuition and inner peace, Rose Quartz with love and compassion, and Pink Chalcedony with emotional balance and nurturing energy. Together, these gemstones create a beautiful combination centred around trusting yourself, nurturing your heart and finding your calm.\n\nDetails: Amethyst • Rose Quartz • Pink Chalcedony • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "A dreamy blend of blush pinks, lilac and soft purple tones, featuring Amethyst, Rose Quartz and Pink Chalcedony. Amethyst is traditionally associated with intuition and inner peace, Rose Quartz with love and compassion, and Pink Chalcedony with emotional balance and nurturing energy. Together, these gemstones create a beautiful combination centred around trusting yourself, nurturing your heart and finding your calm.\n\nDetails: Amethyst • Rose Quartz • Pink Chalcedony • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/rosewater-dreams-bracelet-1.jpg",
       "/images/products/rosewater-dreams-bracelet-2.jpg",
@@ -74,7 +74,7 @@ const PRODUCTS = [
     "name": "Sea Guardian Bracelet",
     "price": "R279.00",
     "category": "bracelets",
-    "desc": "Protection • Wisdom • Serenity • Good Fortune\n\nInspired by the beauty of the ocean, this bracelet combines vibrant turquoise stones with luminous freshwater pearls and a delicate golden sea turtle charm. Turquoise has long been treasured across cultures and is traditionally associated with protection, courage and good fortune, while freshwater pearls symbolise wisdom, femininity and serenity. A beautiful coastal-inspired piece with a meaningful touch.\n\nDetails: Turquoise • Freshwater pearls • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Protection • Wisdom • Serenity • Good Fortune\n\nInspired by the beauty of the ocean, this bracelet combines vibrant turquoise stones with luminous freshwater pearls and a delicate golden sea turtle charm. Turquoise has long been treasured across cultures and is traditionally associated with protection, courage and good fortune, while freshwater pearls symbolise wisdom, femininity and serenity. A beautiful coastal-inspired piece with a meaningful touch.\n\nDetails: Turquoise • Freshwater pearls • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/sea-guardian-bracelet-1.jpg",
       "/images/products/sea-guardian-bracelet-2.jpg",
@@ -86,7 +86,7 @@ const PRODUCTS = [
     "name": "Seafoam Magic Bracelet",
     "price": "R279.00",
     "category": "bracelets",
-    "desc": "Courage • Authenticity • Motivation • Confidence\n\nA dreamy blend of icy blue gemstones, featuring Aquamarine, Amazonite and Blue Apatite. With their beautiful ocean-inspired shades, these stones create a delicate yet colourful combination. Aquamarine is traditionally associated with courage and clear communication, Amazonite with authenticity and emotional balance, and Blue Apatite with motivation, confidence and pursuing your goals.\n\nDetails: Aquamarine • Amazonite • Blue Apatite • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Courage • Authenticity • Motivation • Confidence\n\nA dreamy blend of icy blue gemstones, featuring Aquamarine, Amazonite and Blue Apatite. With their beautiful ocean-inspired shades, these stones create a delicate yet colourful combination. Aquamarine is traditionally associated with courage and clear communication, Amazonite with authenticity and emotional balance, and Blue Apatite with motivation, confidence and pursuing your goals.\n\nDetails: Aquamarine • Amazonite • Blue Apatite • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/seafoam-magic-bracelet-1.jpg",
       "/images/products/seafoam-magic-bracelet-2.jpg",
@@ -121,7 +121,7 @@ const PRODUCTS = [
     "name": "Touch of Turquoise Bracelet",
     "price": "R229.00",
     "category": "bracelets",
-    "desc": "Protection • Good Fortune • Wisdom • Communication\n\nA delicate gold bracelet featuring vibrant turquoise stones, beautifully paired with sparkling cut-glass accents and fine dangling details. Turquoise has long been treasured across cultures and is traditionally associated with protection, courage, good fortune and clear communication. A lovely combination of colour, sparkle and timeless elegance.\n\nDetails: Turquoise • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Protection • Good Fortune • Wisdom • Communication\n\nA delicate gold bracelet featuring vibrant turquoise stones, beautifully paired with sparkling cut-glass accents and fine dangling details. Turquoise has long been treasured across cultures and is traditionally associated with protection, courage, good fortune and clear communication. A lovely combination of colour, sparkle and timeless elegance.\n\nDetails: Turquoise • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/touch-of-turquoise-bracelet-1.jpg",
       "/images/products/touch-of-turquoise-bracelet-2.jpg",
@@ -133,7 +133,7 @@ const PRODUCTS = [
     "name": "Blue Moon Statement Drops",
     "price": "R319.00",
     "category": "earrings",
-    "desc": "Lapis Lazuli • Wisdom • Inner Peace • Spiritual Connection\n\nRich blue Lapis Lazuli meets bright freshwater pearls in this dreamy statement pair. Elegant, eye-catching and made for adding a little celestial colour to your look.\n\nDetails: Lapis Lazuli • Freshwater pearls • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Lapis Lazuli • Wisdom • Inner Peace • Spiritual Connection\n\nRich blue Lapis Lazuli meets bright freshwater pearls in this dreamy statement pair. Elegant, eye-catching and made for adding a little celestial colour to your look.\n\nDetails: Lapis Lazuli • Freshwater pearls • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/blue-moon-statement-drops-1.jpg",
       "/images/products/blue-moon-statement-drops-2.jpg",
@@ -145,7 +145,7 @@ const PRODUCTS = [
     "name": "Celestial Charm Earrings",
     "price": "R289.00",
     "category": "earrings",
-    "desc": "Freshwater Pearls • Carnelian • Goldstone • New Beginnings\n\nA playful mix of luminous pearls, warm Carnelian and shimmering Goldstone, finished with delicate chains and tiny star charms. Pearls symbolise wisdom and new beginnings, while Carnelian and Goldstone are associated with confidence, creativity and ambition.\n\nDetails: Freshwater pearls • Carnelian • Goldstone • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Freshwater Pearls • Carnelian • Goldstone • New Beginnings\n\nA playful mix of luminous pearls, warm Carnelian and shimmering Goldstone, finished with delicate chains and tiny star charms. Pearls symbolise wisdom and new beginnings, while Carnelian and Goldstone are associated with confidence, creativity and ambition.\n\nDetails: Freshwater pearls • Carnelian • Goldstone • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/celestial-charm-earrings-1.jpg",
       "/images/products/celestial-charm-earrings-2.jpg",
@@ -181,7 +181,7 @@ const PRODUCTS = [
     "name": "Enchanted Charm Huggies",
     "price": "R289.00",
     "category": "earrings",
-    "desc": "Labradorite • Pearls • New Beginnings • Manifestation\n\nShimmering Labradorite, luminous freshwater pearls and delicate charms come together in these playful little huggies. A magical everyday piece for fresh starts and a touch of sparkle.\n\nDetails: Labradorite • Freshwater pearls • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Labradorite • Pearls • New Beginnings • Manifestation\n\nShimmering Labradorite, luminous freshwater pearls and delicate charms come together in these playful little huggies. A magical everyday piece for fresh starts and a touch of sparkle.\n\nDetails: Labradorite • Freshwater pearls • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/enchanted-charm-huggies-1.jpg",
       "/images/products/enchanted-charm-huggies-2.jpg"
@@ -226,7 +226,7 @@ const PRODUCTS = [
     "name": "Koi Spirit Earrings",
     "price": "R269.00",
     "category": "earrings",
-    "desc": "Passion • Courage • Abundance • Love • Emotional Balance\n\nA playful pair of golden fish earrings adorned with a colourful mix of gemstones and delicate pearl-like accents.\nGarnet is traditionally associated with passion and vitality, Carnelian with courage and creativity, Green Aventurine with luck and abundance, and Pink Quartz with love and emotional harmony.\n\nDetails: Garnet • Carnelian • Green Aventurine • Pink-Purple Quartz • Imitation Pearls • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Passion • Courage • Abundance • Love • Emotional Balance\n\nA playful pair of golden fish earrings adorned with a colourful mix of gemstones and delicate pearl-like accents.\nGarnet is traditionally associated with passion and vitality, Carnelian with courage and creativity, Green Aventurine with luck and abundance, and Pink Quartz with love and emotional harmony.\n\nDetails: Garnet • Carnelian • Green Aventurine • Pink-Purple Quartz • Imitation Pearls • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/koi-spirit-earrings-1.jpg",
       "/images/products/koi-spirit-earrings-2.jpg",
@@ -238,7 +238,7 @@ const PRODUCTS = [
     "name": "Labradorite Drops",
     "price": "R279.00",
     "category": "earrings",
-    "desc": "Labradorite • Intuition • Awakening • Transformation\n\nFaceted Labradorite beads catch the light with flashes of blue and green, finished with delicate gold hoops. Labradorite is traditionally associated with intuition, awakening and transformation — perfect for trusting your inner knowing and embracing change.\n\nDetails: Labradorite • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Labradorite • Intuition • Awakening • Transformation\n\nFaceted Labradorite beads catch the light with flashes of blue and green, finished with delicate gold hoops. Labradorite is traditionally associated with intuition, awakening and transformation — perfect for trusting your inner knowing and embracing change.\n\nDetails: Labradorite • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/labradorite-drops-1.jpg",
       "/images/products/labradorite-drops-2.jpg",
@@ -261,7 +261,7 @@ const PRODUCTS = [
     "name": "Midnight Tiger Hoops",
     "price": "R269.00",
     "category": "earrings",
-    "desc": "Tiger’s Eye • Confidence • Courage • Grounding\n\nDeep blue Tiger’s Eye hoops with flashes of colour that catch the light as you move. A bold everyday pair inspired by confidence, courage and trusting your own strength.\n\nDetails: Blue Tiger’s Eye • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Tiger’s Eye • Confidence • Courage • Grounding\n\nDeep blue Tiger’s Eye hoops with flashes of colour that catch the light as you move. A bold everyday pair inspired by confidence, courage and trusting your own strength.\n\nDetails: Blue Tiger’s Eye • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/midnight-tiger-hoops-1.jpg",
       "/images/products/midnight-tiger-hoops-2.jpg",
@@ -273,7 +273,7 @@ const PRODUCTS = [
     "name": "Moonbeam Drop Earrings",
     "price": "R279.00",
     "category": "earrings",
-    "desc": "Opalite • Freshwater Pearls\n\nDreamy Opalite and luminous freshwater pearls come together in a delicate celestial-inspired design. Soft, feminine and easy to wear from day to night.\n\nDetails: Opalite • Freshwater pearls • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Opalite • Freshwater Pearls\n\nDreamy Opalite and luminous freshwater pearls come together in a delicate celestial-inspired design. Soft, feminine and easy to wear from day to night.\n\nDetails: Opalite • Freshwater pearls • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/moonbeam-drop-earrings-1.jpg",
       "/images/products/moonbeam-drop-earrings-2.jpg"
@@ -284,7 +284,7 @@ const PRODUCTS = [
     "name": "Pearl Whisper Earrings",
     "price": "R269.00",
     "category": "earrings",
-    "desc": "Wisdom • Femininity • New Beginnings\n\nDelicate freshwater pearls on fine gold threads, made to move softly with you. Pearls are traditionally associated with wisdom, femininity and new beginnings — a little reminder of growth, grace and stepping into your next chapter.\n\nDetails: Freshwater pearls • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Wisdom • Femininity • New Beginnings\n\nDelicate freshwater pearls on fine gold threads, made to move softly with you. Pearls are traditionally associated with wisdom, femininity and new beginnings — a little reminder of growth, grace and stepping into your next chapter.\n\nDetails: Freshwater pearls • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/pearl-whisper-earrings-1.jpg",
       "/images/products/pearl-whisper-earrings-2.jpg",
@@ -296,7 +296,7 @@ const PRODUCTS = [
     "name": "Posie Earrings",
     "price": "R239.00",
     "category": "earrings",
-    "desc": "A little bloom of beauty. The Posie Earrings feature delicate flower-shaped resin charms suspended from elegant gold-tone hoops. Playful, feminine and effortlessly charming.\n\nDetails: 18K gold-plated stainless steel • Hypoallergenic • Waterproof • Tarnish-resistant • Resin floral charms",
+    "desc": "A little bloom of beauty. The Posie Earrings feature delicate flower-shaped resin charms suspended from elegant gold-tone hoops. Playful, feminine and effortlessly charming.\n\nDetails: 18K gold-plated stainless steel • Hypoallergenic • Tarnish-resistant • Resin floral charms",
     "images": [
       "/images/products/posie-earrings-1.jpg",
       "/images/products/posie-earrings-2.jpg",
@@ -308,7 +308,7 @@ const PRODUCTS = [
     "name": "Strawberry Spell Hoops",
     "price": "R289.00",
     "category": "earrings",
-    "desc": "Strawberry Quartz • Love • Confidence • Joy\n\nSweet and playful, these statement hoops feature raw Strawberry Quartz beads in beautiful shades of pink and red. Strawberry Quartz is traditionally associated with love, confidence and positive energy — a little reminder to embrace your own magic.\n\nDetails: Strawberry Quartz • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Strawberry Quartz • Love • Confidence • Joy\n\nSweet and playful, these statement hoops feature raw Strawberry Quartz beads in beautiful shades of pink and red. Strawberry Quartz is traditionally associated with love, confidence and positive energy — a little reminder to embrace your own magic.\n\nDetails: Strawberry Quartz • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/strawberry-spell-hoops-1.jpg",
       "/images/products/strawberry-spell-hoops-2.jpg",
@@ -320,7 +320,7 @@ const PRODUCTS = [
     "name": "Sunset Sorbet Hoops",
     "price": "R289.00",
     "category": "earrings",
-    "desc": "Joy • Confidence • Creativity • Vitality\n\nA playful mix of pink, orange and deep red gemstones, wrapped around delicate gold hoops. Featuring Pink Quartz, Orange Aventurine and Garnet, these colourful statement earrings bring a warm, sunset-inspired pop of colour to any outfit.\n\nDetails: Pink Quartz • Orange Aventurine • Garnet • 18K gold-plated stainless steel • Tarnish-proof • Hypoallergenic • Waterproof",
+    "desc": "Joy • Confidence • Creativity • Vitality\n\nA playful mix of pink, orange and deep red gemstones, wrapped around delicate gold hoops. Featuring Pink Quartz, Orange Aventurine and Garnet, these colourful statement earrings bring a warm, sunset-inspired pop of colour to any outfit.\n\nDetails: Pink Quartz • Orange Aventurine • Garnet • 18K gold-plated stainless steel • Tarnish-proof • Hypoallergenic",
     "images": [
       "/images/products/sunset-sorbet-hoops-1.jpg",
       "/images/products/sunset-sorbet-hoops-2.jpg",
@@ -332,7 +332,7 @@ const PRODUCTS = [
     "name": "Wildflower Earrings",
     "price": "R189.00",
     "category": "earrings",
-    "desc": "Sculptural golden flowers with delicate turquoise accents and luminous imitation pearl centres. A playful statement pair that brings a little floral charm and vintage-inspired elegance to any outfit.\n\nDetails: Stainless steel • 18K gold plated • Turquoise accents • Imitation pearls • Waterproof • Hypoallergenic",
+    "desc": "Sculptural golden flowers with delicate turquoise accents and luminous imitation pearl centres. A playful statement pair that brings a little floral charm and vintage-inspired elegance to any outfit.\n\nDetails: Stainless steel • 18K gold plated • Turquoise accents • Imitation pearls • Hypoallergenic",
     "images": [
       "/images/products/wildflower-earrings-1.jpg",
       "/images/products/wildflower-earrings-2.jpg",
@@ -357,7 +357,7 @@ const PRODUCTS = [
     "name": "Aurora Floating Necklace",
     "price": "R299.00",
     "category": "necklaces",
-    "desc": "Labradorite • Manifestation • Awakening • Intuition\n\nA faceted Labradorite stone with flashes of blue, green and gold, suspended from a delicate gold-tone chain. Labradorite is traditionally associated with manifestation, awakening and intuition.\n\nDetails: Labradorite • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Labradorite • Manifestation • Awakening • Intuition\n\nA faceted Labradorite stone with flashes of blue, green and gold, suspended from a delicate gold-tone chain. Labradorite is traditionally associated with manifestation, awakening and intuition.\n\nDetails: Labradorite • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/aurora-floating-necklace-1.jpg",
       "/images/products/aurora-floating-necklace-2.jpg",
@@ -370,7 +370,7 @@ const PRODUCTS = [
     "name": "Confetti Dreams Necklace",
     "price": "R369.00",
     "category": "necklaces",
-    "desc": "Joy • Abundance • Serenity • Harmony • New Beginnings\n\nA colourful mix of natural gemstones and luminous freshwater pearls, brought together with delicate golden accents. Featuring Green Aventurine, Aquamarine, Chalcedony and dyed Quartz, each stone adds its own beautiful shade to this playful yet elegant design. Finished with dangling freshwater pearls, it’s a little celebration of colour, texture and individuality.\n\nGreen Aventurine is traditionally associated with luck and abundance, Aquamarine with calm and clear communication, Chalcedony with harmony and balance, and Quartz with clarity and positive energy.\n\nDetails: Freshwater pearls • Green Aventurine • Aquamarine • Dyed Quartz • Chalcedony • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Joy • Abundance • Serenity • Harmony • New Beginnings\n\nA colourful mix of natural gemstones and luminous freshwater pearls, brought together with delicate golden accents. Featuring Green Aventurine, Aquamarine, Chalcedony and dyed Quartz, each stone adds its own beautiful shade to this playful yet elegant design. Finished with dangling freshwater pearls, it’s a little celebration of colour, texture and individuality.\n\nGreen Aventurine is traditionally associated with luck and abundance, Aquamarine with calm and clear communication, Chalcedony with harmony and balance, and Quartz with clarity and positive energy.\n\nDetails: Freshwater pearls • Green Aventurine • Aquamarine • Dyed Quartz • Chalcedony • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/confetti-dreams-necklace-1.jpg",
       "/images/products/confetti-dreams-necklace-2.jpg",
@@ -394,7 +394,7 @@ const PRODUCTS = [
     "name": "Crescent Rose Necklace",
     "price": "R349.00",
     "category": "necklaces",
-    "desc": "Love • Compassion • Emotional Balance • Strength\n\nA beautiful blend of soft pink gemstones and golden details, featuring delicate Rose Quartz chips, dusty pink Rhodonite beads and a striking gold crescent pendant. Rose Quartz is traditionally associated with love, compassion and emotional healing, while Rhodonite is linked to inner strength, forgiveness and emotional balance. A romantic, earthy piece with a touch of celestial charm.\n\nDetails: Rose Quartz • Rhodonite • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Love • Compassion • Emotional Balance • Strength\n\nA beautiful blend of soft pink gemstones and golden details, featuring delicate Rose Quartz chips, dusty pink Rhodonite beads and a striking gold crescent pendant. Rose Quartz is traditionally associated with love, compassion and emotional healing, while Rhodonite is linked to inner strength, forgiveness and emotional balance. A romantic, earthy piece with a touch of celestial charm.\n\nDetails: Rose Quartz • Rhodonite • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/crescent-rose-necklace-1.jpg",
       "/images/products/crescent-rose-necklace-2.jpg",
@@ -406,7 +406,7 @@ const PRODUCTS = [
     "name": "Daisy Fields Necklace",
     "price": "R239.00",
     "category": "necklaces",
-    "desc": "Femininity • Inner Child Connection • Joy •\n\nA delicate gold necklace adorned with tiny daisy-inspired flowers, each made from little imitation pearls with a golden centre. Sweet, romantic and effortlessly feminine, it brings a touch of flower-field charm to any outfit. Perfect for adding a little floral detail to your everyday look.\n\nDetails: Imitation pearls • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Femininity • Inner Child Connection • Joy •\n\nA delicate gold necklace adorned with tiny daisy-inspired flowers, each made from little imitation pearls with a golden centre. Sweet, romantic and effortlessly feminine, it brings a touch of flower-field charm to any outfit. Perfect for adding a little floral detail to your everyday look.\n\nDetails: Imitation pearls • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/daisy-fields-necklace-1.jpg",
       "/images/products/daisy-fields-necklace-2.jpg",
@@ -431,7 +431,7 @@ const PRODUCTS = [
     "name": "Evil Eye’s Embrace Necklace",
     "price": "R319.00",
     "category": "necklaces",
-    "desc": "Protection • Peace • Wisdom • Good Fortune\n\nA beautiful blend of turquoise, luminous freshwater pearls and traditional blue glass evil-eye beads. \nWorn across many cultures for centuries, the evil eye symbol is believed to protect against envy, jealousy and negative energy. Turquoise is traditionally associated with protection, courage, good fortune and clear communication, while freshwater pearls symbolise wisdom, purity and feminine grace. A meaningful combination of beauty, symbolism and cultural tradition.\n\nDetails: Turquoise • Freshwater pearls • Glass beads • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Protection • Peace • Wisdom • Good Fortune\n\nA beautiful blend of turquoise, luminous freshwater pearls and traditional blue glass evil-eye beads. \nWorn across many cultures for centuries, the evil eye symbol is believed to protect against envy, jealousy and negative energy. Turquoise is traditionally associated with protection, courage, good fortune and clear communication, while freshwater pearls symbolise wisdom, purity and feminine grace. A meaningful combination of beauty, symbolism and cultural tradition.\n\nDetails: Turquoise • Freshwater pearls • Glass beads • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/evil-eyes-embrace-necklace-1.jpg",
       "/images/products/evil-eyes-embrace-necklace-2.jpg"
@@ -442,7 +442,7 @@ const PRODUCTS = [
     "name": "Eye of Protection Necklace",
     "price": "R259.00",
     "category": "necklaces",
-    "desc": "Inspired by the ancient evil eye talisman, worn across Mediterranean and Middle Eastern cultures to guard against envy and negative intentions. Five striking blue eyes sit against luminous mother-of-pearl, bringing together traditional symbolism and delicate golden details. The evil eye represents protection and awareness, while mother-of-pearl is associated with intuition, femininity and emotional harmony.\n\nDetails: Mother of pearl • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Inspired by the ancient evil eye talisman, worn across Mediterranean and Middle Eastern cultures to guard against envy and negative intentions. Five striking blue eyes sit against luminous mother-of-pearl, bringing together traditional symbolism and delicate golden details. The evil eye represents protection and awareness, while mother-of-pearl is associated with intuition, femininity and emotional harmony.\n\nDetails: Mother of pearl • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/eye-of-protection-necklace-1.jpg",
       "/images/products/eye-of-protection-necklace-2.jpg"
@@ -453,7 +453,7 @@ const PRODUCTS = [
     "name": "Fairy’s Treasure Necklace",
     "price": "R319.00",
     "category": "necklaces",
-    "desc": "Mixed Gemstones • Joy • Creativity • Abundance • Self-Expression\n\nA little treasure trove of colour, sparkle and natural gemstones, finished with a radiant Swarovski crystal. A playful piece made for adding colour, creativity and a little everyday magic.\n\nDetails: Mixed natural gemstones • Swarovski crystal • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Mixed Gemstones • Joy • Creativity • Abundance • Self-Expression\n\nA little treasure trove of colour, sparkle and natural gemstones, finished with a radiant Swarovski crystal. A playful piece made for adding colour, creativity and a little everyday magic.\n\nDetails: Mixed natural gemstones • Swarovski crystal • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/fairys-treasure-necklace-1.jpg",
       "/images/products/fairys-treasure-necklace-2.jpg",
@@ -476,7 +476,7 @@ const PRODUCTS = [
     "name": "Garden of Gems Necklace",
     "price": "R419.00",
     "category": "necklaces",
-    "desc": "Creativity • Abundance • Wisdom • New Beginnings\n\nA playful mix of colourful gemstones and luminous freshwater pearls, finished with delicate gold-tone detailing. Tourmaline brings creativity, Green Aventurine invites abundance, Turquoise carries wisdom, while pearls symbolise new beginnings.\n\nDetails: Tourmaline • Green Aventurine • Turquoise • Freshwater pearls • Stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Creativity • Abundance • Wisdom • New Beginnings\n\nA playful mix of colourful gemstones and luminous freshwater pearls, finished with delicate gold-tone detailing. Tourmaline brings creativity, Green Aventurine invites abundance, Turquoise carries wisdom, while pearls symbolise new beginnings.\n\nDetails: Tourmaline • Green Aventurine • Turquoise • Freshwater pearls • Stainless steel • Hypoallergenic",
     "images": [
       "/images/products/garden-of-gems-necklace-1.jpg",
       "/images/products/garden-of-gems-necklace-2.jpg",
@@ -513,7 +513,7 @@ const PRODUCTS = [
     "name": "Midnight Tiger Necklace",
     "price": "R249.00",
     "category": "necklaces",
-    "desc": "Tiger’s Eye • Confidence • Courage • Grounding\n\nA faceted Tiger’s Eye stone hangs from a delicate gold-tone chain, bringing warm earthy tones and wild energy. Made for trusting yourself, moving boldly and embracing your inner strength.\n\nDetails: Tiger’s Eye • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Tiger’s Eye • Confidence • Courage • Grounding\n\nA faceted Tiger’s Eye stone hangs from a delicate gold-tone chain, bringing warm earthy tones and wild energy. Made for trusting yourself, moving boldly and embracing your inner strength.\n\nDetails: Tiger’s Eye • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/midnight-tiger-necklace-1.jpg",
       "/images/products/midnight-tiger-necklace-2.jpg",
@@ -525,7 +525,7 @@ const PRODUCTS = [
     "name": "Pearls of Grace Necklace",
     "price": "R349.00",
     "category": "necklaces",
-    "desc": "Wisdom • Femininity • Elegance • Serenity\n\nA delicate gold chain adorned with luminous freshwater pearls in varying sizes, creating a beautiful, softly layered effect. Each pearl has its own natural shape and lustre, giving the necklace a timeless, romantic feel. Elegant worn on its own or layered with your favourite pieces.\n\nDetails: Freshwater pearls • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Wisdom • Femininity • Elegance • Serenity\n\nA delicate gold chain adorned with luminous freshwater pearls in varying sizes, creating a beautiful, softly layered effect. Each pearl has its own natural shape and lustre, giving the necklace a timeless, romantic feel. Elegant worn on its own or layered with your favourite pieces.\n\nDetails: Freshwater pearls • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/pearls-of-grace-necklace-1.jpg",
       "/images/products/pearls-of-grace-necklace-2.jpg",
@@ -537,7 +537,7 @@ const PRODUCTS = [
     "name": "Rainbow Fish Necklace",
     "price": "R449.00",
     "category": "necklaces",
-    "desc": "Mixed Gemstones • Joy • Abundance • Self-Expression\n\nA colourful mix of freshwater pearls and faceted gemstones, finished with a detailed golden fish charm. Each colour brings its own little spark, creating a playful piece inspired by joy, abundance and self-expression.\n\nDetails: Freshwater pearls • Mixed gemstones • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Mixed Gemstones • Joy • Abundance • Self-Expression\n\nA colourful mix of freshwater pearls and faceted gemstones, finished with a detailed golden fish charm. Each colour brings its own little spark, creating a playful piece inspired by joy, abundance and self-expression.\n\nDetails: Freshwater pearls • Mixed gemstones • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/rainbow-fish-necklace-1.jpg",
       "/images/products/rainbow-fish-necklace-2.jpg",
@@ -550,7 +550,7 @@ const PRODUCTS = [
     "name": "Rainbow’s End Necklace",
     "price": "R219.00",
     "category": "necklaces",
-    "desc": "Wisdom • Calm • Abundance • Confidence • Love • Passion\n\nA colourful mix of faceted gemstones in rich rainbow tones, finished with delicate gold detailing. Each stone carries its own intention, creating a playful piece made for self-expression, confidence and bringing a little more colour into your everyday.\n\nDetails: Lapis Lazuli • Aquamarine • Green Aventurine • Carnelian • Dyed Quartz • Garnet • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Wisdom • Calm • Abundance • Confidence • Love • Passion\n\nA colourful mix of faceted gemstones in rich rainbow tones, finished with delicate gold detailing. Each stone carries its own intention, creating a playful piece made for self-expression, confidence and bringing a little more colour into your everyday.\n\nDetails: Lapis Lazuli • Aquamarine • Green Aventurine • Carnelian • Dyed Quartz • Garnet • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/rainbows-end-necklace-1.jpg",
       "/images/products/rainbows-end-necklace-2.jpg"
@@ -561,7 +561,7 @@ const PRODUCTS = [
     "name": "Serpent’s Elixir Necklace",
     "price": "R359.00",
     "category": "necklaces",
-    "desc": "Transformation • Protection • Wisdom • Renewal\n\nA striking green gemstone necklace featuring rich Green Onyx beads, delicate golden accents and a sculptural golden serpent pendant. Green Onyx is traditionally associated with strength, balance and personal growth, while the serpent symbol represents transformation, renewal and the wisdom that comes with embracing change. A bold, mystical piece with an earthy elegance.\n\nDetails: Green Onyx • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Transformation • Protection • Wisdom • Renewal\n\nA striking green gemstone necklace featuring rich Green Onyx beads, delicate golden accents and a sculptural golden serpent pendant. Green Onyx is traditionally associated with strength, balance and personal growth, while the serpent symbol represents transformation, renewal and the wisdom that comes with embracing change. A bold, mystical piece with an earthy elegance.\n\nDetails: Green Onyx • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/serpents-elixir-necklace-1.jpg",
       "/images/products/serpents-elixir-necklace-2.jpg",
@@ -573,7 +573,7 @@ const PRODUCTS = [
     "name": "Soul Alignment Necklace",
     "price": "R299.00",
     "category": "necklaces",
-    "desc": "Grounding • Protection • Emotional Balance\n\nA colourful mix of Tourmaline gemstone chips, each with its own unique character, strung along a delicate gold chain. Tourmaline is traditionally associated with grounding, protection and emotional balance — a delicate reminder to stay centred and connected to yourself.\n\nDetails: Tourmaline • Stainless steel chain 18K Gold- plated Waterproof • Hypoallergenic",
+    "desc": "Grounding • Protection • Emotional Balance\n\nA colourful mix of Tourmaline gemstone chips, each with its own unique character, strung along a delicate gold chain. Tourmaline is traditionally associated with grounding, protection and emotional balance — a delicate reminder to stay centred and connected to yourself.\n\nDetails: Tourmaline • Stainless steel chain 18K Gold- plated • Hypoallergenic",
     "images": [
       "/images/products/soul-alignment-necklace-1.jpg",
       "/images/products/soul-alignment-necklace-2.jpg",
@@ -610,7 +610,7 @@ const PRODUCTS = [
     "name": "Sunspell Necklace",
     "price": "R389.00",
     "category": "necklaces",
-    "desc": "Wisdom • New Beginnings • Intuition • Transformation\n\nA delicate pairing of luminous freshwater pearls and sparkling Labradorite beads, finished with a fine gold chain and radiant sun-face pendant. Pearls are traditionally associated with wisdom and new beginnings, while Labradorite symbolises intuition, transformation and inner discovery. A little golden sunshine to carry with you, wherever life takes you.\n\nDetails: Freshwater pearls • Labradorite • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Wisdom • New Beginnings • Intuition • Transformation\n\nA delicate pairing of luminous freshwater pearls and sparkling Labradorite beads, finished with a fine gold chain and radiant sun-face pendant. Pearls are traditionally associated with wisdom and new beginnings, while Labradorite symbolises intuition, transformation and inner discovery. A little golden sunshine to carry with you, wherever life takes you.\n\nDetails: Freshwater pearls • Labradorite • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/sunspell-necklace-1.jpg",
       "/images/products/sunspell-necklace-2.jpg",
@@ -622,7 +622,7 @@ const PRODUCTS = [
     "name": "Terra Bella Necklace",
     "price": "R359.00",
     "category": "necklaces",
-    "desc": "Abundance • Joy • Creativity • Connection\n\nA colourful celebration of natural gemstones and golden details. Featuring an eclectic mix of vibrant gemstone beads, delicate gold accents and beautifully textured medallion charms, Terra Bella brings together earthy tones and playful colour in one eye-catching piece. Each stone adds its own character, creating a necklace that feels as unique as the person wearing it.\n\nDetails: Natural gemstones (some dyed) • Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Abundance • Joy • Creativity • Connection\n\nA colourful celebration of natural gemstones and golden details. Featuring an eclectic mix of vibrant gemstone beads, delicate gold accents and beautifully textured medallion charms, Terra Bella brings together earthy tones and playful colour in one eye-catching piece. Each stone adds its own character, creating a necklace that feels as unique as the person wearing it.\n\nDetails: Natural gemstones (some dyed) • Stainless steel • 18K gold plated • Hypoallergenic",
     "images": [
       "/images/products/terra-bella-necklace-1.jpg",
       "/images/products/terra-bella-necklace-2.jpg",
@@ -634,7 +634,7 @@ const PRODUCTS = [
     "name": "Woodland Spirit Necklace",
     "price": "R269.00",
     "category": "necklaces",
-    "desc": "Smoky Quartz • Grounding • Inner Strength\n\nNatural Smoky Quartz beads frame a delicate gold-toned antler pendant, creating an earthy piece inspired by the quiet magic of the woodland. Smoky Quartz is traditionally associated with grounding and inner strength.\n\nDetails: Smoky Quartz • 18K gold plated stainless steel • Waterproof • Hypoallergenic",
+    "desc": "Smoky Quartz • Grounding • Inner Strength\n\nNatural Smoky Quartz beads frame a delicate gold-toned antler pendant, creating an earthy piece inspired by the quiet magic of the woodland. Smoky Quartz is traditionally associated with grounding and inner strength.\n\nDetails: Smoky Quartz • 18K gold plated stainless steel • Hypoallergenic",
     "images": [
       "/images/products/woodland-spirit-necklace-1.jpg",
       "/images/products/woodland-spirit-necklace-2.jpg"
@@ -645,7 +645,7 @@ const PRODUCTS = [
     "name": "Solstice Ring",
     "price": "R309.00",
     "category": "rings",
-    "desc": "Intuition • Transformation • Inner Strength\n\nA striking Labradorite stone set in ornate gold detailing, with beautiful flashes of blue, green and gold that shift in the light. Labradorite is traditionally associated with intuition, transformation and spiritual awakening, making this a meaningful piece for those drawn to the deeper side of gemstones.\n\nDetails: Labradorite • 316L gold plated • Stainless steel • Waterproof • Hypoallergenic • Adjustable",
+    "desc": "Intuition • Transformation • Inner Strength\n\nA striking Labradorite stone set in ornate gold detailing, with beautiful flashes of blue, green and gold that shift in the light. Labradorite is traditionally associated with intuition, transformation and spiritual awakening, making this a meaningful piece for those drawn to the deeper side of gemstones.\n\nDetails: Labradorite • 316L gold plated • Stainless steel • Hypoallergenic • Adjustable",
     "images": [
       "/images/products/solstice-ring-1.jpg",
       "/images/products/solstice-ring-2.jpg"
