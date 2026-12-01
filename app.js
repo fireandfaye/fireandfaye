@@ -1017,7 +1017,7 @@ function escapeHtml(s) {
     // sells as before. The checkout enforces the real limit; this is only what
     // the customer is shown.
     const LOW_STOCK = 2;
-    const SHIPS_TEXT = 'Ships within 2&ndash;3 working days';
+    const SHIPS_TEXT = 'Ships within 2&ndash;5 working days';
 
     const stockLoaded = fetch(`${SUPABASE_URL}/rest/v1/rpc/public_stock`, {
       method: 'POST',
