@@ -284,7 +284,7 @@ const PRODUCTS = [
     "name": "Pearl Whisper Earrings",
     "price": "R269.00",
     "category": "earrings",
-    "desc": "Wisdom • Femininity • New Beginnings\n\nDelicate freshwater pearls on fine gold threads, made to move softly with you. Pearls are traditionally associated with wisdom, femininity and new beginnings — a little reminder of growth, grace and stepping into your next chapter.\n\nDetails: Freshwater pearls • 18K gold plated stainless steel • Hypoallergenic",
+    "desc": "Wisdom • Femininity • New Beginnings\n\nDelicate freshwater pearls on fine gold threads, made to move softly with you. Pearls are traditionally associated with wisdom, femininity and new beginnings — a little reminder of growth, grace and stepping into your next chapter.\n\nDetails: Freshwater Pearls • 18K Gold-Plated Stainless-Steel • Tarnish-Resistant",
     "images": [
       "/images/products/pearl-whisper-earrings-1.jpg",
       "/images/products/pearl-whisper-earrings-2.jpg",
