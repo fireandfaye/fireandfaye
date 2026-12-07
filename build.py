@@ -81,8 +81,8 @@ SELLER_HTML = """    <dl class="policy-seller">
 # Returns and shipping terms for the product markup. They restate the Returns
 # and Shipping pages: change those and these together.
 RETURN_DAYS = 7
-HANDLING_DAYS = (2, 5)
-TRANSIT_DAYS = (2, 5)
+HANDLING_DAYS = (0, 2)
+TRANSIT_DAYS = (1, 3)
 
 
 def shipping_fees():
@@ -320,7 +320,7 @@ def product_page(p, nav, footer):
         <p class="pdp-price">{p['price']}</p>
         <p class="pdp-desc">{html.escape(p["desc"])}</p>
         <button class="btn-primary pdp-add" id="pdp-add" type="button" data-id="{p['id']}">Add to Cart</button>
-        <p class="pdp-note">Free shipping on orders from <span data-fee="free-min">R499</span> · Courier, 2&ndash;5 working days</p>
+        <p class="pdp-note">Free shipping on orders over <span data-fee="free-min">R499</span> · Delivered within 5 working days</p>
         <p class="pdp-note pdp-links"><a href="/returns/">Returns</a> · <a href="/shipping/">Shipping</a> · <a href="/care/">Jewellery care</a></p>
       </div>
     </div>
@@ -418,7 +418,7 @@ def cart_page(nav, footer):
         <div class="ship-opt ship-opt-only">
           <span class="ship-opt-text">
             <span class="ship-opt-name">Shipping</span>
-            <span class="ship-opt-note" id="delivery-note">Courier, 2&ndash;5 working days</span>
+            <span class="ship-opt-note" id="delivery-note">Delivered within 5 working days</span>
           </span>
           <span class="ship-opt-price" id="delivery-price"></span>
         </div>

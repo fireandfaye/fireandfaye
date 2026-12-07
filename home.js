@@ -152,7 +152,7 @@
         btn.textContent = 'Message sent ✦';
         btn.style.background = 'var(--sage-deep)';
         btn.style.color = 'var(--white)';
-        note.textContent = "Thank you — I'll reply within 48 hours.";
+        note.textContent = "Thank you — I'll reply within 2 working days.";
         note.style.color = 'var(--sage-deep)';
         form.reset();
 
@@ -161,7 +161,7 @@
           btn.disabled = false;
           btn.style.background = 'var(--gold)';
           btn.style.color = 'var(--espresso)';
-          note.textContent = "I'll reply within 48 hours. Follow @fireandfaye for new drops.";
+          note.textContent = "I'll reply within 2 working days. Follow @fireandfaye for new drops.";
           note.style.color = '';
         }, 6000);
       } catch (err) {

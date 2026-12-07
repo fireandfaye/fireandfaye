@@ -425,7 +425,7 @@ function escapeHtml(s) {
     }
 
     if (cartLines) document.getElementById('delivery-note').textContent =
-      'Courier, 2\u20135 working days, anywhere in South Africa';
+      'Delivered within 5 working days, anywhere in South Africa';
 
     // ── Address autocomplete (Google Places) ──────
     // The customer picks their address from Google's suggestions, so the
@@ -1017,7 +1017,7 @@ function escapeHtml(s) {
     // sells as before. The checkout enforces the real limit; this is only what
     // the customer is shown.
     const LOW_STOCK = 2;
-    const SHIPS_TEXT = 'Ships within 2&ndash;5 working days';
+    const SHIPS_TEXT = 'Delivered within 5 working days';
 
     const stockLoaded = fetch(`${SUPABASE_URL}/rest/v1/rpc/public_stock`, {
       method: 'POST',
