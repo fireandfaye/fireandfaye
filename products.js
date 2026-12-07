@@ -622,7 +622,7 @@ const PRODUCTS = [
     "name": "Terra Bella Necklace",
     "price": "R359.00",
     "category": "necklaces",
-    "desc": "Abundance • Joy • Creativity • Connection\n\nA colourful celebration of natural gemstones and golden details. Featuring an eclectic mix of vibrant gemstone beads, delicate gold accents and beautifully textured medallion charms, Terra Bella brings together earthy tones and playful colour in one eye-catching piece. Each stone adds its own character, creating a necklace that feels as unique as the person wearing it.\n\nDetails: Natural gemstones (some dyed) • Stainless steel • 18K gold plated • Hypoallergenic",
+    "desc": "Abundance • Joy • Creativity • Connection\n\nA colourful celebration of natural gemstones and golden details. Featuring an eclectic mix of vibrant gemstone beads, delicate gold accents and beautifully textured medallion charms, Terra Bella brings together earthy tones and playful colour in one eye-catching piece. Each stone adds its own character, creating a necklace that feels as unique as the person wearing it.\n\nDetails: Natural Gemstones (some dyed) • Stainless Steel • 18K Gold-Plated • Tarnish Resistant",
     "images": [
       "/images/products/terra-bella-necklace-1.jpg",
       "/images/products/terra-bella-necklace-2.jpg",
