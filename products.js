@@ -344,7 +344,7 @@ const PRODUCTS = [
     "name": "Aurelia Necklace",
     "price": "R279.00",
     "category": "necklaces",
-    "desc": "A delicate arrangement of pear-shaped sparkling stones, thoughtfully designed to create a romantic and timeless look. The Aurelia is feminine, graceful and effortlessly beautiful.\n\nDetails: Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "A delicate arrangement of pear-shaped sparkling stones, thoughtfully designed to create a romantic and timeless look. The Aurelia is feminine, graceful and effortlessly beautiful.\n\nDetails: Stainless steel • 18K Gold Plating • Waterproof • Tarnish-Resistant",
     "images": [
       "/images/products/aurelia-necklace-1.jpg",
       "/images/products/aurelia-necklace-2.jpg",
