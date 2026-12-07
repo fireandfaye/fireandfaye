@@ -16,7 +16,7 @@ const PRODUCTS = [
     "name": "Clover & Cloud Bracelet",
     "price": "R249.00",
     "category": "bracelets",
-    "desc": "Abundance • Opportunity • Inner Harmony • New Beginnings\n\nA delicate double-chain bracelet featuring soft green Aventurine and dreamy Opalite beads, finished with golden details. Green Aventurine is traditionally associated with luck and abundance, while Opalite is associated with emotional balance, clarity and new beginnings.\n\nDetails: Green Aventurine • Opalite • Stainless steel • 18K gold plated • Hypoallergenic",
+    "desc": "Abundance • Opportunity • Inner Harmony • New Beginnings\n\nA delicate double-chain bracelet featuring soft green Aventurine and dreamy Opalite beads, finished with golden details. Green Aventurine is traditionally associated with luck and abundance, while Opalite is associated with emotional balance, clarity and new beginnings.\n\nDetails: Green Aventurine • Opalite • Stainless Steel • 18K Gold-Plated • Tarnish-Resistant",
     "images": [
       "/images/products/clover-and-cloud-bracelet-1.jpg",
       "/images/products/clover-and-cloud-bracelet-2.jpg",
