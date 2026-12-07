@@ -98,7 +98,7 @@ const PRODUCTS = [
     "name": "Seven Stars Bracelet",
     "price": "R219.00",
     "category": "bracelets",
-    "desc": "A beautiful gold chain bracelet adorned with seven sparkling stones, each delicately set along the chain. Its bold yet feminine design brings together golden shine and a touch of celestial sparkle. \n\nDetails: Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "A beautiful gold chain bracelet adorned with seven sparkling stones, each delicately set along the chain. Its bold yet feminine design brings together golden shine and a touch of celestial sparkle. \n\nDetails: Stainless Steel • 18K Gold-Plated • Waterproof • Tarnish-Resistant",
     "images": [
       "/images/products/seven-stars-bracelet-1.jpg",
       "/images/products/seven-stars-bracelet-2.jpg"
