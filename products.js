@@ -238,7 +238,7 @@ const PRODUCTS = [
     "name": "Labradorite Drops",
     "price": "R279.00",
     "category": "earrings",
-    "desc": "Labradorite • Intuition • Awakening • Transformation\n\nFaceted Labradorite beads catch the light with flashes of blue and green, finished with delicate gold hoops. Labradorite is traditionally associated with intuition, awakening and transformation — perfect for trusting your inner knowing and embracing change.\n\nDetails: Labradorite • 18K gold plated stainless steel • Hypoallergenic",
+    "desc": "Labradorite • Intuition • Awakening • Transformation\n\nFaceted Labradorite beads catch the light with flashes of blue and green, finished with delicate gold hoops. Labradorite is traditionally associated with intuition, awakening and transformation — perfect for trusting your inner knowing and embracing change.\n\nDetails: Labradorite • 18K Gold-Plated Stainless Steel • Tarnish-Resistant",
     "images": [
       "/images/products/labradorite-drops-1.jpg",
       "/images/products/labradorite-drops-2.jpg",
