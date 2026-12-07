@@ -170,7 +170,7 @@ const PRODUCTS = [
     "name": "Classic Hoops",
     "price": "R149.00",
     "category": "earrings",
-    "desc": "Bold, rounded gold hoops with a smooth, glossy finish. An effortless everyday staple that adds a little golden glow to any outfit.\n\nDetails: Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Bold, rounded gold hoops with a smooth, glossy finish. An effortless everyday staple that adds a little golden glow to any outfit.\n\nDetails: Stainless Steel • 18K Gold-Plated • Waterproof • Tarnish-Resistant",
     "images": [
       "/images/products/classic-hoops-1.jpg",
       "/images/products/classic-hoops-2.jpg"
