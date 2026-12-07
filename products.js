@@ -634,7 +634,7 @@ const PRODUCTS = [
     "name": "Woodland Spirit Necklace",
     "price": "R269.00",
     "category": "necklaces",
-    "desc": "Smoky Quartz • Grounding • Inner Strength\n\nNatural Smoky Quartz beads frame a delicate gold-toned antler pendant, creating an earthy piece inspired by the quiet magic of the woodland. Smoky Quartz is traditionally associated with grounding and inner strength.\n\nDetails: Smoky Quartz • 18K gold plated stainless steel • Hypoallergenic",
+    "desc": "Smoky Quartz • Grounding • Inner Strength\n\nNatural Smoky Quartz beads frame a delicate gold-toned antler pendant, creating an earthy piece inspired by the quiet magic of the woodland. Smoky Quartz is traditionally associated with grounding and inner strength.\n\nDetails: Smoky Quartz • 18K Gold-Plated Stainless Steel • Tarnish Resistant",
     "images": [
       "/images/products/woodland-spirit-necklace-1.jpg",
       "/images/products/woodland-spirit-necklace-2.jpg"
