@@ -645,7 +645,7 @@ const PRODUCTS = [
     "name": "Solstice Ring",
     "price": "R309.00",
     "category": "rings",
-    "desc": "Intuition • Transformation • Inner Strength\n\nA striking Labradorite stone set in ornate gold detailing, with beautiful flashes of blue, green and gold that shift in the light. Labradorite is traditionally associated with intuition, transformation and spiritual awakening, making this a meaningful piece for those drawn to the deeper side of gemstones.\n\nDetails: Labradorite • 316L gold plated • Stainless steel • Hypoallergenic • Adjustable",
+    "desc": "Intuition • Transformation • Inner Strength\n\nA striking Labradorite stone set in ornate gold detailing, with beautiful flashes of blue, green and gold that shift in the light. Labradorite is traditionally associated with intuition, transformation and spiritual awakening, making this a meaningful piece for those drawn to the deeper side of gemstones.\n\nDetails: Labradorite • 316L Gold-Plated • Stainless Steel • Tarnish-Resistant • Adjustable",
     "images": [
       "/images/products/solstice-ring-1.jpg",
       "/images/products/solstice-ring-2.jpg"
