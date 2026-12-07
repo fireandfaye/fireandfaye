@@ -215,7 +215,7 @@ const PRODUCTS = [
     "name": "Golden Goddess Hoops",
     "price": "R159.00",
     "category": "earrings",
-    "desc": "Bold, sculptural gold hoops with a glossy, rounded finish that catches the light beautifully. Effortlessly glamorous and made to stand out, these are the kind of earrings that turn even the simplest outfit into a look.\n\nDetails: Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "Bold, sculptural gold hoops with a glossy, rounded finish that catches the light beautifully. Effortlessly glamorous and made to stand out, these are the kind of earrings that turn even the simplest outfit into a look.\n\nDetails: Stainless Steel • 18K Gold-Plated • Waterproof • Tarnish-Resistant",
     "images": [
       "/images/products/golden-goddess-hoops-1.jpg",
       "/images/products/golden-goddess-hoops-2.jpg"
