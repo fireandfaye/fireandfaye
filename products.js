@@ -332,7 +332,7 @@ const PRODUCTS = [
     "name": "Wildflower Earrings",
     "price": "R189.00",
     "category": "earrings",
-    "desc": "Sculptural golden flowers with delicate turquoise accents and luminous imitation pearl centres. A playful statement pair that brings a little floral charm and vintage-inspired elegance to any outfit.\n\nDetails: Stainless steel • 18K gold plated • Turquoise accents • Imitation pearls • Hypoallergenic",
+    "desc": "Sculptural golden flowers with delicate turquoise accents and luminous imitation pearl centres. A playful statement pair that brings a little floral charm and vintage-inspired elegance to any outfit.\n\nDetails: Stainless Steel • 18K Gold-Plated • Tarnish Resistant",
     "images": [
       "/images/products/wildflower-earrings-1.jpg",
       "/images/products/wildflower-earrings-2.jpg",
