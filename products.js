@@ -586,7 +586,7 @@ const PRODUCTS = [
     "name": "Stardust Prism Necklace",
     "price": "R299.00",
     "category": "necklaces",
-    "desc": "Clarity • Joy • Self-Expression\n\nA luminous square Swarovski crystal suspended delicately from a fine chain, catching the light with every movement. This magical piece represents clarity, joy and self-expression: a little reminder to let yourself sparkle.",
+    "desc": "Clarity • Joy • Self-Expression\n\nA luminous square Swarovski crystal suspended delicately from a fine chain, catching the light with every movement. This magical piece represents clarity, joy and self-expression: a little reminder to let yourself sparkle.\nDetails:  Swarovski Crystal・18K Gold-Plated ・Stainless Steel ・Tarnish-Resistant",
     "images": [
       "/images/products/stardust-prism-necklace-1.jpg",
       "/images/products/stardust-prism-necklace-2.jpg",
