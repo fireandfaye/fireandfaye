@@ -308,7 +308,7 @@ const PRODUCTS = [
     "name": "Strawberry Spell Hoops",
     "price": "R289.00",
     "category": "earrings",
-    "desc": "Strawberry Quartz • Love • Confidence • Joy\n\nSweet and playful, these statement hoops feature raw Strawberry Quartz beads in beautiful shades of pink and red. Strawberry Quartz is traditionally associated with love, confidence and positive energy — a little reminder to embrace your own magic.\n\nDetails: Strawberry Quartz • 18K gold plated stainless steel • Hypoallergenic",
+    "desc": "Strawberry Quartz • Love • Confidence • Joy\n\nSweet and playful, these statement hoops feature raw Strawberry Quartz beads in beautiful shades of pink and red. Strawberry Quartz is traditionally associated with love, confidence and positive energy — a little reminder to embrace your own magic.\n\nDetails: Strawberry Quartz • 18K Gold-Plated Stainless Steel • Tarnish-Resistant",
     "images": [
       "/images/products/strawberry-spell-hoops-1.jpg",
       "/images/products/strawberry-spell-hoops-2.jpg",
