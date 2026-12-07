@@ -818,6 +818,22 @@ def main():
             open(path, "w", encoding="utf-8").write(product_page(p, nav, footer))
             written.append(path)
 
+        # A product that was unlisted, renamed or moved to another category
+        # leaves its old page behind, still live with a stale price. Remove
+        # any folder here that is not a current product. Only a folder holding
+        # nothing but a generated index.html is touched.
+        keep = {p["id"] for p in items}
+        for name in sorted(os.listdir(slug)):
+            folder = f"{slug}/{name}"
+            if name in keep or not os.path.isdir(folder):
+                continue
+            if os.listdir(folder) == ["index.html"]:
+                os.remove(f"{folder}/index.html")
+                os.rmdir(folder)
+                print(f"  removed stale page {folder}/")
+            else:
+                print(f"  ! {folder}/ is not a current product but holds other files: left alone")
+
     os.makedirs("cart", exist_ok=True)
     open("cart/index.html", "w", encoding="utf-8").write(cart_page(nav, footer))
     written.append("cart/index.html")
