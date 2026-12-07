@@ -226,7 +226,7 @@ const PRODUCTS = [
     "name": "Koi Spirit Earrings",
     "price": "R269.00",
     "category": "earrings",
-    "desc": "Passion • Courage • Abundance • Love • Emotional Balance\n\nA playful pair of golden fish earrings adorned with a colourful mix of gemstones and delicate pearl-like accents.\nGarnet is traditionally associated with passion and vitality, Carnelian with courage and creativity, Green Aventurine with luck and abundance, and Pink Quartz with love and emotional harmony.\n\nDetails: Garnet • Carnelian • Green Aventurine • Pink-Purple Quartz • Imitation Pearls • Stainless steel • 18K gold plated • Hypoallergenic",
+    "desc": "Passion • Courage • Abundance • Love • Emotional Balance\n\nA playful pair of golden fish earrings adorned with a colourful mix of gemstones and delicate pearl-like accents.\nGarnet is traditionally associated with passion and vitality, Carnelian with courage and creativity, Green Aventurine with luck and abundance, and Pink Quartz with love and emotional harmony.\n\nDetails: Garnet • Carnelian • Green Aventurine • Dyed Quartz • Imitation Pearls • Stainless Steel • 18K Gold-Plated • Tarnish-Resistant",
     "images": [
       "/images/products/koi-spirit-earrings-1.jpg",
       "/images/products/koi-spirit-earrings-2.jpg",
