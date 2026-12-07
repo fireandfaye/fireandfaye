@@ -382,7 +382,7 @@ const PRODUCTS = [
     "name": "Constellation Necklace",
     "price": "R259.00",
     "category": "necklaces",
-    "desc": "A delicate gold necklace featuring five sparkling stones, arranged like a tiny constellation along the chain. Perfect for everyday wear, this timeless piece adds a subtle touch of celestial sparkle to any outfit.\n\nDetails: Stainless steel • 18K gold plated • Waterproof • Hypoallergenic",
+    "desc": "A delicate gold necklace featuring five sparkling stones, arranged like a tiny constellation along the chain. Perfect for everyday wear, this timeless piece adds a subtle touch of celestial sparkle to any outfit.\n\nDetails: Stainless Steel • 18K Gold-Plated • Waterproof • Tarnish-Resistant",
     "images": [
       "/images/products/constellation-necklace-1.jpg",
       "/images/products/constellation-necklace-2.jpg",
