@@ -181,7 +181,7 @@ const PRODUCTS = [
     "name": "Enchanted Charm Huggies",
     "price": "R289.00",
     "category": "earrings",
-    "desc": "Labradorite • Pearls • New Beginnings • Manifestation\n\nShimmering Labradorite, luminous freshwater pearls and delicate charms come together in these playful little huggies. A magical everyday piece for fresh starts and a touch of sparkle.\n\nDetails: Labradorite • Freshwater pearls • 18K gold plated stainless steel • Hypoallergenic",
+    "desc": "Labradorite • Pearls • New Beginnings • Manifestation\n\nShimmering Labradorite, luminous freshwater pearls and delicate charms come together in these playful little huggies. A magical everyday piece for fresh starts and a touch of sparkle.\n\nDetails: Labradorite • Freshwater pearls • 18K Gold-Plated Stainless Steel • Tarnish-Resistant",
     "images": [
       "/images/products/enchanted-charm-huggies-1.jpg",
       "/images/products/enchanted-charm-huggies-2.jpg"
