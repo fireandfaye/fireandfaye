@@ -610,7 +610,7 @@ const PRODUCTS = [
     "name": "Sunspell Necklace",
     "price": "R389.00",
     "category": "necklaces",
-    "desc": "Wisdom • New Beginnings • Intuition • Transformation\n\nA delicate pairing of luminous freshwater pearls and sparkling Labradorite beads, finished with a fine gold chain and radiant sun-face pendant. Pearls are traditionally associated with wisdom and new beginnings, while Labradorite symbolises intuition, transformation and inner discovery. A little golden sunshine to carry with you, wherever life takes you.\n\nDetails: Freshwater pearls • Labradorite • Stainless steel • 18K gold plated • Hypoallergenic",
+    "desc": "Wisdom • New Beginnings • Intuition • Transformation\n\nA delicate pairing of luminous freshwater pearls and sparkling Labradorite beads, finished with a fine gold chain and radiant sun-face pendant. Pearls are traditionally associated with wisdom and new beginnings, while Labradorite symbolises intuition, transformation and inner discovery. A little golden sunshine to carry with you, wherever life takes you.\n\nDetails: Freshwater Pearls • Labradorite • Stainless Steel • 18K Gold-Plated • Tarnish Resistant",
     "images": [
       "/images/products/sunspell-necklace-1.jpg",
       "/images/products/sunspell-necklace-2.jpg",
